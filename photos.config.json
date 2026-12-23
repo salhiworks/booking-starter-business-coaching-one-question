@@ -1,0 +1,9 @@
+{
+  "photos": [
+    { "name": "pencil", "master": "pencil", "ratio": "2:3", "width": 1360, "widths": [600, 1000, 1360], "quality": 58 },
+    { "name": "ines", "master": "ines", "ratio": "3:2", "width": 2040, "widths": [900, 1600, 2040], "quality": 60 },
+    { "name": "ines-tall", "master": "ines", "position": "west", "ratio": "4:5", "width": 1080, "widths": [480, 800, 1080], "quality": 58 },
+    { "name": "chair", "master": "chair", "ratio": "16:9", "width": 2688, "widths": [900, 1800, 2688], "quality": 58 },
+    { "name": "fruit", "master": "fruit", "ratio": "4:5", "width": 1792, "widths": [600, 1200, 1792], "quality": 58 }
+  ]
+}
