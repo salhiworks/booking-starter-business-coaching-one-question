@@ -18,7 +18,7 @@ export const siteContent = defineSiteContent({
       label: 'Brand',
       description: 'Your name or logo and your colour.',
       fields: [
-        { type: 'text', id: 'brand.wordmark', label: 'Name', help: 'Shown in the header.', default: 'Ines Calloway', maxLength: 28, required: true },
+        { type: 'text', id: 'brand.wordmark', label: 'Name', help: 'Shown in the header.', default: 'Ines Calloway', maxLength: 40, required: true },
         { type: 'image', id: 'brand.logo', label: 'Logo', help: 'Optional. Replaces the name in the header.', default: null, aspectRatio: 4 },
         { type: 'text', id: 'brand.trade', label: 'What you do', help: 'Under or beside your name. One line.', default: 'Business coaching by video', maxLength: 44 },
         { type: 'color', id: 'brand.accent', label: 'Brand colour', help: 'It fills whole screens. Text on it is chosen for you.', default: '#ff5533' },
